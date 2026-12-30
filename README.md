@@ -14,6 +14,10 @@ Pokémon Zatch Bell is route stop 5 in Pokemon MuseAi Community by Git-FED. New 
 
 ![Pokémon Zatch Bell cover](assets/cover.svg)
 
+## Gallery
+
+![Pokémon Zatch Bell gallery card](assets/gallery.svg)
+
 Patch-only when available. Bring your own clean game copy. No ROM is hosted or included in this repository.
 
 ## Release
